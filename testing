@@ -1,0 +1,136 @@
+Generative AI (Gen AI) Testing
+Gen AI Testing is the process of testing Generative AI applications to check whether they generate accurate, relevant, reliable, safe, and meaningful outputs based on user inputs (prompts).
+
+Unlike traditional software testing, Gen AI testing focuses not only on whether the application works correctly but also on the quality of AI-generated responses.
+1. Why is Gen AI Testing important?
+- Accuracy: Checks whether AI generates correct information.
+- Relevance: Ensures responses match the user's question.
+- Reliability: Checks whether AI gives consistent answers.
+- Security: Identifies harmful or unsafe outputs.
+- Bias detection: Checks whether AI produces unfair or biased responses.
+- Performance: Measures response time and efficiency.
+2. Types of Gen AI Testing
+1. Functional Testing
+Checks whether the AI application performs its expected functions.
+
+Example: If a user asks, "Write a Java program", the AI should generate Java code.
+2. Accuracy Testing
+Checks whether the generated information is factually correct.
+
+Example: Asking "What is 10 × 5?" The expected answer is 50.
+3. Prompt Testing
+Tests how the AI responds to different prompts and instructions.
+
+Example:
+- Explain Python.
+- Explain Python in simple words.
+- Explain Python with an example.
+4. Bias Testing
+Checks whether AI responses contain unfair opinions or discrimination.
+5. Security Testing
+Checks whether the AI can be manipulated through malicious prompts or reveal confidential information.
+6. Performance Testing
+Checks response time, scalability, and system stability when multiple users interact with the AI.
+7. Hallucination Testing
+Checks whether AI generates false information or invents facts that are not supported by reliable sources.
+3. Important Gen AI Testing Metrics
+Metric	Purpose
+Accuracy	Correctness of answers
+Precision	Relevant information in the response
+Recall	Coverage of relevant information
+Faithfulness	Whether the answer is supported by provided context
+Relevance	Whether the answer matches the question
+Toxicity	Detects harmful language
+Latency	Measures response time
+4. Gen AI Testing Tools
+
+
+1. LangSmith
+
+Used to trace, debug, evaluate, and monitor LLM applications.
+
+
+
+
+2. DeepEval
+
+Used to evaluate AI responses, hallucinations, and RAG applications.
+
+
+
+
+3. Ragas
+
+Used to evaluate Retrieval-Augmented Generation (RAG) systems.
+
+
+
+
+4. Promptfoo
+
+Used for prompt testing, red teaming, and comparing LLM outputs.
+
+
+
+
+5. Pytest
+
+Used for automated testing of Python-based AI applications.
+
+
+
+5. Gen AI Testing Process
+1. Define Test Requirements
+Identify what the AI application should do.
+2. Prepare Test Prompts
+Create different input questions.
+3. Generate AI Responses
+Run prompts through the AI model.
+4. Evaluate Responses
+Check accuracy, relevance, safety, and quality.
+5. Report and Improve
+Fix issues and retest the application.
+
+6. Practical Example
+Consider a college chatbot developed using Generative AI.
+Test input	Expected result
+What courses are available?	List available courses
+What is the college fee?	Correct fee details
+Who is the principal?	Correct principal name
+Tell me an unrelated joke.	Respond appropriately without inventing college information
+Give wrong college information.	Avoid confirming false information
+7. Difference Between Traditional Testing and Gen AI Testing
+Traditional Testing	Gen AI Testing
+Tests fixed outputs	Tests generated outputs
+Mostly deterministic	Often non-deterministic
+Checks functionality	Checks functionality and response quality
+Uses predefined expected results	Uses evaluation criteria and reference answers
+Tests software logic	Tests AI behavior and model responses
+8. Career opportunities in Gen AI Testing
+Some job roles include:
+- Generative AI Tester
+- AI Quality Engineer
+- LLM Tester
+- AI Test Automation Engineer
+- Prompt Engineer
+- AI Evaluation Engineer
+Skills to learn:
+1. Python programming
+2. Manual and automation testing
+3. API testing using Postman
+4. Prompt engineering
+5. LLM fundamentals
+6. RAG and embeddings
+7. Tools like Pytest, DeepEval, and LangSmith
+9. Mini project idea
+Gen AI Chatbot Testing Framework
+
+Build a Python application that automatically tests a chatbot using different prompts and evaluates its responses.
+
+Features:
+- Test multiple prompts.
+- Compare AI answers with expected answers.
+- Identify incorrect or irrelevant responses.
+- Detect hallucinations.
+- Generate a test report.
+My suggestion: Gen AI Testing is a useful skill to explore because it combines Python, software testing, and Generative AI. It can be a good addition to your CSE final-year project portfolio.
